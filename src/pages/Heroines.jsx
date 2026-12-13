@@ -9,6 +9,9 @@ const rankMeta = [
   { icon: "🥉", label: "المركز الثالث" },
   { icon: "⭐", label: "المركز الرابع" },
   { icon: "⭐", label: "المركز الخامس" },
+  { icon: "⭐", label: "المركز السادس" },
+  { icon: "⭐", label: "المركز السابع" },
+  { icon: "⭐", label: "المركز الثامن" },
 ];
 
 function rankFor(index) {

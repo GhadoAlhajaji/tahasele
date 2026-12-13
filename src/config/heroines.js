@@ -4,36 +4,51 @@
  * لتعديل الأسماء والنقاط: غيّري قيمة name و score داخل كل بطاقة.
  * اتركي الحقل فارغًا "" ليظهر النص التوضيحي في الصفحة.
  * لإضافة طالبة: انسخي أحد الأسطر { name: "", score: "" } والصقيه داخل نفس القائمة.
- * ترتيب البطاقات هو ترتيب المراكز: الأول، ثم الثاني، ثم الثالث، ثم الرابع، ثم الخامس.
+ * ترتيب البطاقات هو ترتيب المراكز من الأعلى نقاطًا إلى الأقل.
  */
-const emptyBoard = () => [
-  { name: "", score: "" },
-  { name: "", score: "" },
-  { name: "", score: "" },
-  { name: "", score: "" },
-  { name: "", score: "" },
-];
-
 export const heroineSections = [
   {
     id: "biology",
     title: "بطلات الأحياء",
     kicker: "أعلى النقاط في الأحياء",
     icon: "🧬",
-    students: emptyBoard(),
+    students: [
+      { name: "مريم حياة", score: "1000" },
+      { name: "منار", score: "960" },
+      { name: "وداد", score: "600" },
+      { name: "سديم بدر", score: "360" },
+      { name: "منتهى", score: "100" },
+    ],
   },
   {
     id: "physics",
     title: "بطلات الفيزياء",
     kicker: "أعلى النقاط في الفيزياء",
     icon: "⚛️",
-    students: emptyBoard(),
+    students: [
+      { name: "وداد", score: "1000" },
+      { name: "مريم حياة", score: "980" },
+      { name: "منتهى", score: "970" },
+      { name: "منار", score: "900" },
+      { name: "مارينا", score: "880" },
+      { name: "اسماء", score: "860" },
+      { name: "فاطمة", score: "820" },
+    ],
   },
   {
     id: "chemistry",
     title: "بطلات الكيمياء",
     kicker: "أعلى النقاط في الكيمياء",
     icon: "⚗️",
-    students: emptyBoard(),
+    students: [
+      { name: "منتهى", score: "1000" },
+      { name: "صفاء", score: "1000" },
+      { name: "مريم حياة", score: "1000" },
+      { name: "اسماء", score: "990" },
+      { name: "منار منتصر", score: "990" },
+      { name: "وجدان سلطان", score: "980" },
+      { name: "مهره", score: "940" },
+      { name: "مارينا", score: "930" },
+    ],
   },
 ];
