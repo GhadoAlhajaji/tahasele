@@ -13,11 +13,11 @@ export const heroineSections = [
     kicker: "أعلى النقاط في الأحياء",
     icon: "🧬",
     students: [
+      { name: "منتهى", score: "1000" },
       { name: "مريم حياة", score: "1000" },
       { name: "منار", score: "960" },
       { name: "وداد", score: "600" },
       { name: "سديم بدر", score: "360" },
-      { name: "منتهى", score: "100" },
     ],
   },
   {
