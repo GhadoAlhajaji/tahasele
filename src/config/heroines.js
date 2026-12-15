@@ -15,8 +15,8 @@ export const heroineSections = [
     students: [
       { name: "منتهى", score: "1000" },
       { name: "مريم حياة", score: "1000" },
+      { name: "وداد", score: "1000" },
       { name: "منار", score: "960" },
-      { name: "وداد", score: "600" },
       { name: "سديم بدر", score: "360" },
     ],
   },
